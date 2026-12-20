@@ -1,6 +1,6 @@
 cask "noodle" do
-  version "0.1.16"
-  sha256 "994aecfb74307adc89b7736501f62a57da83dd4c1526d7edebc5e1ac393cacd4"
+  version "0.1.17"
+  sha256 "76fdcd1c0d58eafe7e0de2308908252334530fd8dd47dc70247f85d77a77a51c"
 
   url "https://github.com/richstokes/Noodle/releases/download/v#{version}/Noodle.dmg"
   name "Noodle"
